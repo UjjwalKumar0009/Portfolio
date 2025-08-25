@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta Basics -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UJJWAL KUMAR — AI & Full Stack Developer Portfolio</title>
+  <meta name="description" content="Portfolio of UJJWAL KUMAR, B.Tech CSE (AIML) at Technocrats Institute of Technology, affiliated with RGPV. Aspiring AI & Full Stack Developer showcasing projects, skills, certifications, and journey." />
+  <meta name="keywords" content="Ujjwal Kumar, portfolio, AI, AIML, Full Stack, Machine Learning, Deep Learning, Data Science, AZ-900, Technocrats Institute of Technology, RGPV" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="UJJWAL KUMAR — AI & Full Stack Developer" />
+  <meta property="og:description" content="Aspiring AI & Full Stack Developer | Problem Solver | Innovator" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/0f1020/ffffff&text=UJJWAL+KUMAR" />
+  <meta property="og:url" content="https://your-domain.example/">
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Icons (feather) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.css" media="print" onload="this.media='all'">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "UJJWAL KUMAR",
+    "email": "mailto:ujjwalsingh7750@gmail.com",
+    "jobTitle": "Aspiring AI & Full Stack Developer",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Technocrats Institute of Technology",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "RGPV" }
+    },
+    "knowsAbout": ["Artificial Intelligence","Machine Learning","Deep Learning","Data Science","Full Stack Development","C","C++","Python"],
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Professional certification",
+      "name": "Microsoft Azure Fundamentals (AZ-900)"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/your-linkedin-username",
+      "https://github.com/your-github-username"
+    ],
+    "url": "https://your-domain.example/"
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg:#0b0d17;
+      --surface:#0f1226;
+      --card:#111433;
+      --muted:#9aa3b2;
+      --text:#e6e9f2;
+      --primary:#6c7bff;
+      --accent:#12d6df;
+      --success:#3ee98a;
+      --warning:#ffd166;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --radius:16px;
+      --radius-sm:12px;
+      --radius-lg:24px;
+      --maxw:1200px;
+      --grad:linear-gradient(135deg, #6c7bff 0%, #12d6df 45%, #9a6bff 100%);
+      --glass:rgba(255,255,255,.06);
+      --border:1px solid rgba(255,255,255,.08);
+      --focus:0 0 0 3px rgba(108,123,255,.45), 0 0 0 6px rgba(18,214,223,.25);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 800px at 80% -10%, #1a1c3f 0%, transparent 60%),
+        radial-gradient(1000px 700px at -10% 20%, #0f1432 0%, transparent 60%),
+        var(--bg);
+      overflow-x:hidden;
+    }
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+    /* Skip link */
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{left:16px;top:16px;width:auto;height:auto;padding:10px 14px;background:#111a3a;color:white;border-radius:8px;z-index:10000}
+
+    /* Nav */
+    header{
+      position:sticky;top:0;z-index:1000;
+      backdrop-filter:saturate(140%) blur(10px);
+      background:linear-gradient(180deg, rgba(10,12,25,.7), rgba(10,12,25,.3));
+      border-bottom:var(--border);
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px}
+    .brand .logo{
+      width:34px;height:34px;border-radius:10px;background:var(--grad);
+      box-shadow:0 0 30px rgba(18,214,223,.25), inset 0 0 30px rgba(255,255,255,.06);
+    }
+    .nav a:hover{opacity:.9}
+    .nav-links{display:flex;gap:18px;align-items:center}
+    .pill{
+      padding:10px 14px;border-radius:999px;background:var(--glass);border:var(--border);
+      transition:.25s box-shadow,.25s transform,.25s background;
+    }
+    .pill:hover{box-shadow:0 10px 24px rgba(108,123,255,.25);background:rgba(255,255,255,.08);transform:translateY(-1px)}
+    .btn-primary{
+      background:var(--grad);color:#0a0c19;border:none;
+      box-shadow:0 10px 30px rgba(18,214,223,.35), 0 0 0 1px rgba(255,255,255,.1) inset;
+    }
+    .btn-primary:hover{transform:translateY(-1px) scale(1.01)}
+    .btn-ghost{background:var(--glass);border:var(--border)}
+    .btn{padding:12px 18px;border-radius:12px;display:inline-flex;align-items:center;gap:10px;font-weight:600}
+    .btn:focus-visible{outline:none;box-shadow:var(--focus)}
+
+    /* Hero */
+    .hero{
+      position:relative;isolation:isolate;
+      padding:80px 0 40px;
+    }
+    .neuro-canvas{
+      position:absolute;inset:0;z-index:-1;opacity:.6;pointer-events:none;
+      mask-image:radial-gradient(70% 60% at 50% 20%, black 50%, transparent 100%);
+    }
+    .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+    h1{
+      font-family:"Space Grotesk", Inter, sans-serif;
+      font-size:clamp(36px, 6vw, 64px);
+      line-height:1.05;margin:10px 0 12px;letter-spacing:.5px;
+      background:linear-gradient(180deg,#ffffff 0%, #c6cbff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+      text-shadow:0 0 40px rgba(108,123,255,.15);
+    }
+    .tagline{font-size:clamp(16px, 2.4vw, 20px);color:#c9d2e6}
+    .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px}
+    .hero-card{
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:var(--border);border-radius:var(--radius-lg);padding:22px;
+      box-shadow:var(--shadow)
+    }
+    .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+    .kpi{background:rgba(255,255,255,.04);border:var(--border);border-radius:12px;padding:14px;text-align:center}
+    .kpi b{font-size:22px;display:block}
+
+    /* Sections */
+    section{padding:64px 0}
+    .section-title{
+      font-family:"Space Grotesk", Inter, sans-serif;
+      font-size:clamp(22px, 3vw, 32px);margin:0 0 20px;
+      display:flex;align-items:center;gap:12px
+    }
+    .section-sub{color:var(--muted);margin-top:-10px;margin-bottom:20px}
+
+    /* Grids / Cards */
+    .grid{display:grid;gap:16px}
+    .grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    @media (max-width: 980px){
+      .hero-inner{grid-template-columns:1fr}
+      .grid.cols-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+    }
+    @media (max-width: 640px){
+      .grid.cols-3, .grid.cols-2{grid-template-columns:1fr}
+    }
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.025));
+      border:var(--border);border-radius:var(--radius);padding:18px;position:relative;overflow:hidden;
+      transition:.25s transform,.25s box-shadow,.25s border-color
+    }
+    .card:hover{transform:translateY(-4px);box-shadow:0 12px 34px rgba(108,123,255,.18)}
+    .card-glow::after{
+      content:"";position:absolute;inset:-2px;border-radius:inherit;
+      background:conic-gradient(from 180deg at 50% 50%, rgba(108,123,255,.25), rgba(18,214,223,.25), rgba(154,107,255,.25), transparent 60%);
+      filter:blur(18px);opacity:.0;transition:.3s opacity;z-index:-1
+    }
+    .card-glow:hover::after{opacity:.8}
+
+    /* About */
+    .about p{color:#d7dcef}
+
+    /* Skills */
+    .skill{display:flex;align-items:center;gap:14px;padding:14px;border-radius:12px;background:rgba(255,255,255,.04);border:var(--border)}
+    .skill .icon{width:28px;height:28px;border-radius:8px;background:var(--grad);display:grid;place-items:center;color:#0a0c19;font-weight:700}
+    .meter{height:10px;background:#1a1f44;border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+    .meter>span{display:block;height:100%;background:linear-gradient(90deg,#6c7bff,#12d6df);box-shadow:inset 0 0 12px rgba(255,255,255,.2)}
+
+    /* Certifications */
+    .badge{
+      display:inline-flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+    }
+    .azure-mark{
+      width:40px;height:40px;border-radius:50%;
+      background:radial-gradient(circle at 30% 30%, #00a1f1 0%, #0078d4 60%, #004e8c 100%);
+      box-shadow:inset 0 0 10px rgba(255,255,255,.2), 0 0 20px rgba(0,168,255,.25);
+    }
+
+    /* Projects */
+    .project{
+      display:grid;grid-template-rows:160px auto;gap:12px
+    }
+    .project .thumb{
+      position:relative;border-radius:14px;overflow:hidden;border:var(--border);
+      background:linear-gradient(135deg, rgba(108,123,255,.25), rgba(18,214,223,.15));
+    }
+    .thumb .overlay{
+      position:absolute;inset:0;background:
+        radial-gradient(400px 160px at 30% 30%, rgba(255,255,255,.10), transparent 60%),
+        radial-gradient(600px 240px at 70% 70%, rgba(18,214,223,.12), transparent 65%);
+      mix-blend-luminosity;transition:.3s opacity
+    }
+    .thumb:hover .overlay{opacity:.2}
+    .thumb .hover{
+      position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:.25s opacity;background:rgba(10,12,25,.45);backdrop-filter:blur(3px)
+    }
+    .thumb:hover .hover{opacity:1}
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:var(--border);font-size:12px;color:#cfd6ee}
+
+    /* Education / Resume / Strengths */
+    .edu{display:flex;gap:16px;align-items:flex-start}
+    .edu .crest{width:56px;height:56px;border-radius:14px;background:var(--grad);box-shadow:0 10px 24px rgba(18,214,223,.25)}
+    .resume-card{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .strengths{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{padding:10px 12px;border-radius:999px;background:rgba(255,255,255,.05);border:var(--border);font-weight:600}
+
+    /* Timeline */
+    .timeline{position:relative;margin-top:10px}
+    .timeline::before{
+      content:"";position:absolute;left:20px;top:0;bottom:0;width:2px;background:linear-gradient(180deg, #6c7bff, transparent)
+    }
+    .mile{
+      position:relative;margin-left:50px;margin-bottom:18px;padding:14px;border-radius:12px;background:rgba(255,255,255,.04);border:var(--border);
+      opacity:.0;transform:translateY(12px);transition:.5s ease
+    }
+    .mile.show{opacity:1;transform:translateY(0)}
+    .dot{position:absolute;left:-35px;top:16px;width:12px;height:12px;border-radius:50%;background:#6c7bff;box-shadow:0 0 0 4px rgba(108,123,255,.25)}
+    .mile small{color:var(--muted)}
+
+    /* Footer */
+    footer{padding:40px 0;color:#c2c9dd;border-top:var(--border);background:rgba(255,255,255,.02)}
+
+    /* Accessibility & Motion */
+    :focus-visible{outline:none;box-shadow:var(--focus)}
+    @media (prefers-reduced-motion: reduce){
+      *{animation:none !important;transition:none !important;scroll-behavior:auto}
+      .neuro-canvas{display:none}
+    }
+
+    /* Back-to-top */
+    .top-btn{
+      position:fixed;right:16px;bottom:16px;z-index:1000;opacity:0;pointer-events:none;transition:.2s;
+    }
+    .top-btn.show{opacity:1;pointer-events:auto}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header aria-label="Primary">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <span>UJJWAL KUMAR</span>
+      </div>
+      <nav class="nav-links" aria-label="Site">
+        <a class="pill" href="#about">About</a>
+        <a class="pill" href="#skills">Skills</a>
+        <a class="pill" href="#projects">Projects</a>
+        <a class="pill" href="#journey">Journey</a>
+        <a class="pill" href="#education">Education</a>
+        <a class="pill" href="#contact">Contact</a>
+        <a class="btn btn-primary" href="#projects">Explore My Work</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas class="neuro-canvas" id="neuroCanvas" aria-hidden="true"></canvas>
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <p class="tag">Aspiring AI & Full Stack Developer</p>
+        <h1 id="hero-title">UJJWAL KUMAR</h1>
+        <p class="tagline">Aspiring AI & Full Stack Developer | Problem Solver | Innovator</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#projects" aria-label="Explore my projects">
+            <span>Explore My Work</span>
+          </a>
+          <a class="btn btn-ghost" href="#resume" aria-label="View resume">
+            <span>View Resume</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-card" role="region" aria-label="Highlights">
+        <div class="kpis" role="list">
+          <div class="kpi" role="listitem" aria-label="AI & ML Specialization">
+            <b>AI/ML</b>
+            <span>Specialization</span>
+          </div>
+          <div class="kpi" role="listitem" aria-label="Azure Certified">
+            <b>AZ-900</b>
+            <span>Azure Fundamentals</span>
+          </div>
+          <div class="kpi" role="listitem" aria-label="Full Stack Focus">
+            <b>Full Stack</b>
+            <span>Frontend & Backend</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- About -->
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 class="section-title" id="about-title">About Me</h2>
+        <p>
+          I’m a B.Tech CSE student specializing in Artificial Intelligence and Machine Learning at Technocrats Institute of Technology, affiliated with RGPV. I thrive at the intersection of logic and creativity—curious enough to explore new technologies deeply, and disciplined enough to turn ideas into working systems. I adapt quickly, learn continuously, and bring a problem-solving mindset to full stack development and intelligent systems.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 class="section-title" id="skills-title">Skills</h2>
+        <p class="section-sub">A balanced stack across software engineering and intelligent systems.</p>
+
+        <div class="grid cols-3">
+          <!-- Full Stack -->
+          <div class="card card-glow">
+            <div class="skill">
+              <div class="icon" aria-hidden="true">{} </div>
+              <div>
+                <strong>Full Stack Development</strong><br/>
+                <small class="muted">Frontend, backend, APIs, databases</small>
+              </div>
+            </div>
+            <div class="meter" role="meter" aria-label="Full Stack proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+              <span style="width:85%"></span>
+            </div>
+          </div>
+          <!-- AI -->
+          <div class="card card-glow">
+            <div class="skill">
+              <div class="icon" aria-hidden="true">AI</div>
+              <div>
+                <strong>Artificial Intelligence</strong><br/>
+                <small class="muted">Search, planning, NLP & vision basics</small>
+              </div>
+            </div>
+            <div class="meter" role="meter" aria-label="AI proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+              <span style="width:80%"></span>
+            </div>
+          </div>
+          <!-- ML -->
+          <div class="card card-glow">
+            <div class="skill">
+              <div class="icon" aria-hidden="true">ML</div>
+              <div>
+                <strong>Machine Learning</strong><br/>
+                <small class="muted">Supervised, unsupervised, evaluation</small>
+              </div>
+            </div>
+            <div class="meter" role="meter" aria-label="ML proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+              <span style="width:82%"></span>
+            </div>
+          </div>
+          <!-- DL -->
+          <div class="card card-glow">
+            <div class="skill">
+              <div class="icon" aria-hidden="true">DL</div>
+              <div>
+                <strong>Deep Learning</strong><br/>
+                <small class="muted">Neural nets, CNNs, RNNs basics</small>
+              </div>
+            </div>
+            <div class="meter" role="meter" aria-label="DL proficiency" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+              <span style="width:75%"></span>
+            </div>
+          </div>
+          <!-- Data Science -->
+          <div class="card card-glow">
+            <div class="skill">
+              <div class="icon" aria-hidden="true">DS</div>
+              <div>
+                <strong>Data Science</strong><br/>
+                <small class="muted">EDA, visualization, pipelines</small>
+              </div>
+            </div>
+            <div class="meter" role="meter" aria-label="Data Science proficiency" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+              <span style="width:78%"></span>
+            </div>
+          </div>
+          <!-- Languages -->
+          <div class="card card-glow">
+            <div class="skill">
+              <div class="icon" aria-hidden="true">{} </div>
+              <div>
+                <strong>Languages: C, C++, Python</strong><br/>
+                <small class="muted">Problem solving & systems</small>
+              </div>
+            </div>
+            <div class="meter" role="meter" aria-label="Programming proficiency" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+              <span style="width:84%"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" aria-labelledby="certs-title">
+      <div class="container">
+        <h2 class="section-title" id="certs-title">Certifications</h2>
+        <div class="card resume-card">
+          <div class="badge" aria-label="Microsoft Azure Fundamentals AZ-900">
+            <div class="azure-mark" aria-hidden="true"></div>
+            <div>
+              <strong>Microsoft Azure Fundamentals (AZ-900)</strong><br/>
+              <small class="muted">Cloud concepts, services, security & pricing</small>
+            </div>
+          </div>
+          <a class="btn btn-primary" href="https://learn.microsoft.com/api/credentials/share/en-us/UJJWALKUMAR-2852/9FBD31BBDEAD260A?sharingId=3B879DBDF20186A" aria-label="View credential (add your link)">View Credential</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 class="section-title" id="projects-title">Projects</h2>
+        <p class="section-sub">Practical builds that showcase AI thinking and product polish.</p>
+
+        <div class="grid cols-3">
+          <!-- Sign Language Translation -->
+          <article class="card project card-glow">
+            <a class="thumb" href="#" aria-label="Open Sign Language Translation project">
+              <div class="overlay"></div>
+              <div class="hover">
+                <span class="btn btn-primary">View Case Study</span>
+              </div>
+              <img src="https://dummyimage.com/800x450/14183a/ffffff&text=Sign+Language+Translation" alt="Hero image of Sign Language Translation project placeholder"/>
+            </a>
+            <div>
+              <div class="tag">Real-time AI</div>
+              <h3 style="margin:.4rem 0">Sign Language Translation</h3>
+              <p class="muted">Built a real-time sign-to-text pipeline using hand keypoints and sequence models; optimized inference for webcam latency.</p>
+            </div>
+          </article>
+
+          <!-- Movie Suggesting System -->
+          <article class="card project card-glow">
+            <a class="thumb" href="#" aria-label="Open Movie Suggesting System project">
+              <div class="overlay"></div>
+              <div class="hover">
+                <span class="btn btn-primary">View Repo</span>
+              </div>
+              <img src="https://dummyimage.com/800x450/162047/ffffff&text=Movie+Recommender" alt="Cover for Movie Suggesting System project placeholder"/>
+            </a>
+            <div>
+              <div class="tag">Recommender System</div>
+              <h3 style="margin:.4rem 0">Movie Suggesting System</h3>
+              <p class="muted">Hybrid recommendations with content features and similarity; clean UI to explain “why this movie.”</p>
+            </div>
+          </article>
+
+          <!-- Historic Website for Tourists -->
+          <article class="card project card-glow">
+            <a class="thumb" href="#" aria-label="Open Historic Website for Tourists project">
+              <div class="overlay"></div>
+              <div class="hover">
+                <span class="btn btn-primary">Live Demo</span>
+              </div>
+              <img src="https://dummyimage.com/800x450/1a255f/ffffff&text=Historic+Tourist+Website" alt="Cover for Historic Website for Tourists project placeholder"/>
+            </a>
+            <div>
+              <div class="tag">Web Development</div>
+              <h3 style="margin:.4rem 0">Historic Website for Tourists</h3>
+              <p class="muted">Information-rich site with fast navigation, image galleries, and location highlights tailored for travelers.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey / Tech Stack Timeline -->
+    <section id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <h2 class="section-title" id="journey-title">Tech Stack Timeline</h2>
+        <p class="section-sub">How my capabilities evolved across the stack and AI.</p>
+
+        <div class="timeline" aria-label="Career progression timeline">
+          <div class="mile" aria-live="polite">
+            <div class="dot" aria-hidden="true"></div>
+            <strong>Foundations in C, C++, Python</strong><br/>
+            <small>Data structures, algorithms, problem solving</small>
+          </div>
+          <div class="mile">
+            <div class="dot" aria-hidden="true"></div>
+            <strong>Machine Learning Basics</strong><br/>
+            <small>Regression, classification, model evaluation</small>
+          </div>
+          <div class="mile">
+            <div class="dot" aria-hidden="true"></div>
+            <strong>Deep Learning & Computer Vision</strong><br/>
+            <small>Neural networks, CNNs for gesture/sign recognition</small>
+          </div>
+          <div class="mile">
+            <div class="dot" aria-hidden="true"></div>
+            <strong>Full Stack Projects</strong><br/>
+            <small>REST APIs, auth, database design, deployment</small>
+          </div>
+          <div class="mile">
+            <div class="dot" aria-hidden="true"></div>
+            <strong>Microsoft Azure Fundamentals (AZ-900)</strong><br/>
+            <small>Cloud concepts, governance, cost models</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" aria-labelledby="edu-title">
+      <div class="container">
+        <h2 class="section-title" id="edu-title">Education</h2>
+        <div class="card edu card-glow">
+          <div class="crest" aria-hidden="true"></div>
+          <div>
+            <strong>Technocrats Institute of Technology</strong><br/>
+            <small>B.Tech in Computer Science and Engineering (AIML)</small><br/>
+            <small>Affiliated with Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <h2 class="section-title" id="resume-title">Resume</h2>
+        <div class="card resume-card card-glow">
+          <div>
+            <strong>Download my latest resume</strong><br/>
+            <small class="muted">Concise, ATS-friendly, and project-focused</small>
+          </div>
+          <!-- Replace href with your hosted PDF link -->
+          <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener" aria-label="Download resume">Download PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strengths -->
+    <section id="strengths" aria-labelledby="strengths-title">
+      <div class="container">
+        <h2 class="section-title" id="strengths-title">Strengths</h2>
+        <div class="strengths">
+          <span class="chip">Adaptable</span>
+          <span class="chip">Curious</span>
+          <span class="chip">Logical Thinker</span>
+          <span class="chip">Problem Solver</span>
+          <span class="chip">Continuous Learner</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 class="section-title" id="contact-title">Contact</h2>
+        <div class="grid cols-2">
+          <div class="card card-glow">
+            <strong>Email</strong>
+            <p><a href="mailto:ujjwalsingh7750@gmail.com">ujjwalsingh7750@gmail.com</a></p>
+          </div>
+          <div class="card card-glow">
+            <strong>Social</strong>
+            <p>
+              <a class="pill" href="https://www.linkedin.com/in/your-linkedin-username" target="_blank" rel="noopener" aria-label="LinkedIn profile">LinkedIn</a>
+              <a class="pill" href="https://github.com/your-github-username" target="_blank" rel="noopener" aria-label="GitHub profile">GitHub</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer role="contentinfo">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <span>© <span id="year"></span> UJJWAL KUMAR</span>
+      <span style="color:#9aa3b2">Built with a focus on performance, accessibility, and modern design.</span>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#top" class="btn btn-ghost top-btn" id="topBtn" aria-label="Back to top">↑ Top</a>
+
+  <script>
+    // Lightweight neural network background (AI-inspired)
+    (function(){
+      const c = document.getElementById('neuroCanvas');
+      const ctx = c.getContext('2d');
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+      let W, H, nodes;
+
+      function resize(){
+        const rect = c.getBoundingClientRect();
+        W = Math.floor(rect.width * dpr); H = Math.floor(rect.height * dpr);
+        c.width = W; c.height = H;
+        c.style.width = rect.width + 'px';
+        c.style.height = rect.height + 'px';
+        makeNodes();
+      }
+
+      function makeNodes(){
+        const count = Math.max(28, Math.floor((W*H)/(140000)));
+        nodes = new Array(count).fill(0).map(()=>({
+          x: Math.random()*W, y: Math.random()*H,
+          vx: (Math.random()-.5)*.25, vy:(Math.random()-.5)*.25
+        }));
+      }
+
+      function tick(){
+        ctx.clearRect(0,0,W,H);
+        // draw connections
+        for(let i=0;i<nodes.length;i++){
+          const a = nodes[i];
+          a.x += a.vx; a.y += a.vy;
+          if(a.x<0||a.x>W) a.vx*=-1;
+          if(a.y<0||a.y>H) a.vy*=-1;
+
+          for(let j=i+1;j<nodes.length;j++){
+            const b = nodes[j];
+            const dx = a.x-b.x, dy=a.y-b.y;
+            const dist = Math.hypot(dx,dy);
+            if(dist<140*dpr){
+              const alpha = (1 - dist/(140*dpr)) * .35;
+              ctx.strokeStyle = `rgba(108,123,255,${alpha})`;
+              ctx.lineWidth = 1;
+              ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
+            }
+          }
+          // node
+          ctx.fillStyle = 'rgba(18,214,223,.65)';
+          ctx.beginPath(); ctx.arc(a.x,a.y,1.2*dpr,0,Math.PI*2); ctx.fill();
+        }
+        requestAnimationFrame(tick);
+      }
+
+      const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+      if(!mq.matches){
+        window.addEventListener('resize', resize);
+        const ro = new ResizeObserver(resize); ro.observe(c);
+        resize(); tick();
+      } else {
+        c.remove();
+      }
+    })();
+
+    // Reveal timeline milestones on scroll
+    (function(){
+      const items = document.querySelectorAll('.mile');
+      const io = new IntersectionObserver(entries=>{
+        entries.forEach(e=>{
+          if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); }
+        });
+      },{threshold:.2});
+      items.forEach(i=>io.observe(i));
+    })();
+
+    // Back-to-top visibility & current year
+    (function(){
+      const btn = document.getElementById('topBtn');
+      const year = document.getElementById('year');
+      year.textContent = new Date().getFullYear();
+      window.addEventListener('scroll', ()=>{
+        if(window.scrollY > 600){ btn.classList.add('show'); }
+        else { btn.classList.remove('show'); }
+      });
+    })();
+  </script>
+</body>
+</html>
